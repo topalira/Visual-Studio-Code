@@ -9,37 +9,33 @@
 
 <body>
     <script>
-        // 1
-        // let name = prompt('enter your name: ')
-        // alert("hello " + name)
-        // 2
-        // let num = parseInt(prompt('year of your birth: ', 0))
-        // let age = 2025 - num
-        // alert(age)
-        //3
-        // let number = parseFloat(prompt('enter the length of the side of the square: ', 0))
-        // let P = 4 * number
-        // alert(P)
-        //4
-        // let num = parseFloat(prompt('enter a circle radius: ', 0))
-        // let s = 3.14*(num*num)
-        // alert(s)
-        // 5
-        // let s = parseFloat(prompt('enter the distance in km between two cities: ', 0))
-        // let t = parseFloat(prompt('enter commuting hours: ', 0)) 
-        // let v = s/t 
-        // alert(v)
-        //6
-        // let usd = parseFloat(prompt('enter usd: ', 0))
-        // const exchange = 0.85 
-        // let eur = usd * exchange
-        // alert(eur + " euro")
-        //7
-        // let memory = parseFloat(prompt('enter flash drive capacity in GB: ', 0))
-        // const GB = 1024
-        // let num = memory * GB
-        // let num1 = num / 820
-        // alert(parseFloat(num1))
+        let num1 = parseInt(prompt("enter number 1: "))
+        let sign = prompt("enter +,-,/,* : ")
+        let num2 = parseInt(prompt("enter number 2: "))
+        let result
+        switch (sign) {
+            case '+':
+                result = num1 + num2
+                alert(result)
+                break;
+            case '-':
+                result = num1 - num2
+                alert(result)
+                break;
+            case '/':
+                if (num2 == 0) {
+                    alert("error")
+                }
+                result = num1 / num2
+                alert(result)
+                break;
+            case '*':
+                result = num1 * num2
+                alert(result)
+                break;
+            default:
+                alert("error")
+        }
     </script>
 </body>
 
